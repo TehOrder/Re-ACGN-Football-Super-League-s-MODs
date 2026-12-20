@@ -1,0 +1,992 @@
+============================
+Sider DLL: version 7.4.1 (0)
+Filename match: \PES2021.exe
+EnumProcessModules: found 71 loaded DLLs
+handle1 = 0000000014EE1329
+DLL attaching to (G:\Games\PES2021_Re\eFootball PES 2021\PES2021.exe).
+Mapped into PES.
+sider dir: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\
+user profiles dir: C:\Users
+UTF-8 check: ленинградское время ноль часов ноль минут.
+debug = 0
+skip.checks = 0
+game.priority.class = 0x0
+livecpk.enabled = 1
+lookup-cache.enabled = 1
+lua.enabled = 1
+lua.gc.opt = step
+jit.enabled = 1
+luajit.ext.enabled = 1
+dummify.uniparam = 1
+key-cache.ttl-sec = 10
+rewrite-cache.ttl-sec = 10
+cache.size = 32
+start.minimized = 1
+free.side.select = 1
+overlay.enabled = 1
+overlay.on-from-start = 0
+overlay.font = Consolas
+overlay.text-color = 0xc080ff80
+overlay.background-color = 0xc0102010
+overlay.image-alpha-max = 0.800
+overlay.location = 0
+overlay.font-size = 0
+overlay.vkey.toggle = 0x20
+overlay.vkey.next-module = 0x31
+overlay.vkey.prev-module = 0xc0
+overlay.toggle.sound = toggle.wav
+overlay.toggle.sound-volume = 0.50
+overlay.block-input-when-on = 0
+overlay.gamepad-input-blocking.enabled = 1
+match-stats.enabled = 1
+vkey.reload-1 = 0x10
+vkey.reload-2 = 0x52
+close.on.exit = 0
+start.game = 
+exe.name = \PES2021.exe
+save.folder = 
+match.minutes = 0
+screen.width = 0
+screen.height = 0
+--------------------------
+gamepad.dinput.enabled = 0
+gamepad.xinput.enabled = 0
+gamepad.poll-interval-msec = 200
+gamepad.overlay.poll-interval-msec = 32
+gamepad.stick-sensitivity = 0.600
+gamepad.overlay.toggle-1 = RT
+gamepad.overlay.toggle-2 = LT
+gamepad.overlay.next-module = LT
+gamepad.overlay.prev-module = RT
+--------------------------
+Gamepad-to-keyboard mapping: 7 items
+gamepad.keyboard.mapping: 0x0000000700000001 --> (BACK,1,0x36)
+gamepad.keyboard.mapping: 0x0000000e00000001 --> (RSx,1,0x22)
+gamepad.keyboard.mapping: 0x0000000600000001 --> (START,1,0x37)
+gamepad.keyboard.mapping: 0x0000001000000001 --> (DPAD,1,0x2e)
+gamepad.keyboard.mapping: 0x0000000800000001 --> (LS,1,0x38)
+gamepad.keyboard.mapping: 0x0000000900000001 --> (RS,1,0x39)
+gamepad.keyboard.mapping: 0x0000000effffffff --> (RSx,-1,0x21)
+--------------------------
+hook.set-team-id = 1
+hook.set-settings = 1
+hook.context-reset = 1
+hook.trophy-table = 1
+hook.trophy-check = 1
+hook.all-keyboards = 1
+--------------------------
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\MyBalls\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\MyFaces\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\ClaudeRef\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\LLU\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\ReAFSL_Comp\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\Better Cross\
+Using cpk.root: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\livecpk\Faces\
+hook cache: loading...
+hook cache: read 48 entries
+Examining code section: .trace
+Found pattern (hint match) 1 (24,33) of 47 (at 00000001415AD5F0)
+Found pattern (hint match) 2 of 47 (at 00000001415AB805)
+Found pattern (hint match) 3 (32) of 47 (at 00000001415AD501)
+Found pattern (hint match) 6 of 47 (at 00000001414C09D8)
+Found pattern (hint match) 7 (20) of 47 (at 00000001414C0913)
+Found pattern (hint match) 8 (40) of 47 (at 0000000141F5184E)
+Found pattern (hint match) 9 of 47 (at 0000000140AEF66C)
+Found pattern (hint match) 11 of 47 (at 0000000141FC36CB)
+Found pattern (hint match) 13 of 47 (at 0000000140C67D37)
+Found pattern (hint match) 14 of 47 (at 0000000141E5528B)
+Found pattern (hint match) 16 of 47 (at 0000000141714450)
+Found pattern (hint match) 17 (34) of 47 (at 0000000140AA80BD)
+Found pattern (hint match) 18 of 47 (at 00000001414E09A3)
+Found pattern (hint match) 19 of 47 (at 000000014150F545)
+Found pattern (hint match) 21 of 47 (at 0000000140C53DE7)
+Found pattern (hint match) 22 of 47 (at 0000000141EA3240)
+Found pattern (hint match) 23 of 47 (at 00000001415AEE38)
+Found pattern (hint match) 25 of 47 (at 0000000141ED972D)
+Found pattern (hint match) 26 of 47 (at 0000000141ED8CDC)
+Found pattern (hint match) 27 of 47 (at 0000000141ED9CF4)
+Found pattern (hint match) 28 of 47 (at 0000000141EA533F)
+Found pattern (hint match) 29 (35) of 47 (at 00000001422FE870)
+Found pattern (hint match) 30 (4) of 47 (at 00000001415B0CCA)
+Found pattern (hint match) 31 (5) of 47 (at 00000001415AB7E6)
+Found pattern (hint match) 36 of 47 (at 00000001420F1932)
+Found pattern (hint match) 37 of 47 (at 00000001420EFD15)
+Found pattern (hint match) 38 of 47 (at 00000001403F8CC7)
+Found pattern (hint match) 41 of 47 (at 0000000141F08D4D)
+Found pattern (hint match) 42 of 47 (at 000000014047827B)
+Found pattern (hint match) 43 of 47 (at 000000014140E490)
+Found pattern (hint match) 44 of 47 (at 000000014141134C)
+Found pattern (hint match) 45 of 47 (at 000000014141136E)
+Found pattern (hint match) 46 of 47 (at 0000000140405382)
+Found pattern (hint match) 47 of 47 (at 000000014140D343)
+Examining code section: .rdata
+Examining code section: .data
+Examining code section: .pdata
+Examining code section: .xtext
+Examining code section: .tls
+Examining code section: .bss
+Examining code section: .data1
+Examining code section: .impdata
+Found pattern (hint match) 15 (39) of 47 (at 0000000144A92013)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Success:: all hook points found. Sider is enabled now
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sider_read_file_hk: 00007FF90077EAC0
+sider_get_size_hk: 00007FF90077EAE9
+sider_extend_cpk_hk: 00007FF90077EB23
+sider_mem_copy_hk: 00007FF90077EB39
+sider_lookup_file: 00007FF90077EB5F
+loc: 00000001415AD604, addr_loc: 000000014252F3E0
+hook_indirect_call: hooked at 00000001415AD604 (target: 00007FF90077EAC0)
+hook_call: hooked at 00000001415AB816 (target: 00007FF90077EAE9)
+hook_call: hooked at 00000001415AD501 (target: 00007FF90077EB23)
+hook_call: hooked at 00000001415B0CD3 (target: 00007FF90077EB39)
+hook_call_rcx: hooked at 00000001415AB7E6 (target: 00007FF90077EB5F)
+_org_CreateDXGIFactory1: 00007FF854D9BE80
+loc: 000000014239739A, addr_loc: 0000000142530780
+hook_indirect_call: hooked at 000000014239739A (target: 00007FF900754C40)
+loc: 000000014140E4AC, addr_loc: 000000014252F280
+hook_indirect_call: hooked at 000000014140E4AC (target: 00007FF900754320)
+loc: 000000014141135E, addr_loc: 000000014252F2F0
+hook_indirect_call: hooked at 000000014141135E (target: 00007FF900754500)
+loc: 000000014141137F, addr_loc: 000000014252F288
+hook_indirect_call: hooked at 000000014141137F (target: 00007FF900754780)
+loc: 00000001404053A0, addr_loc: 000000014252F1E8
+hook_indirect_call: hooked at 00000001404053A0 (target: 00007FF900754AB0)
+loc: 000000014140D355, addr_loc: 000000014252F298
+hook_indirect_call: hooked at 000000014140D355 (target: 00007FF900754910)
+-------------------------------
+sider_set_team_id: 00007FF90077EB8E
+sider_set_settings: 00007FF90077EBF4
+sider_trophy_check: 00007FF90077EC36
+sider_trophy_check2: 00007FF90077EC64
+sider_trophy_table: 00007FF90077ED09
+sider_context_reset: 00007FF90077EC92
+sider_ball_name: 00007FF90077ED3E
+sider_stadium_name: 00007FF90077ED87
+sider_def_stadium_name: 00007FF90077EDDB
+sider_set_stadium_choice: 00007FF90077EE0D
+sider_check_kit_choice: 00007FF90077EE3F
+sider_data_ready: 00007FF90077EE85
+call_to_move at: 00000001422FE888
+sider_custom_event_rbx_hk: 00007FF90077F071
+sider_goal_scored_hk: 00007FF90077F215
+_hp_at_set_team_id: 00000001414C09D0
+check_addr: 00000001414C09D6
+instruction at check_addr: 7d 16
+Using 1st variation of set_team_id hook
+hook_call_rdx_with_head_and_tail: hooked at 00000001414C09D0 (target: 00007FF90077EB8E)
+hook_call_with_head_and_tail: hooked at 00000001414C0913 (target: 00007FF90077EBF4)
+hook_call_rcx: hooked at 0000000141F51855 (target: 00007FF90077EC36)
+hook_call_rcx: hooked at 0000000141E552A9 (target: 00007FF90077ED09)
+hook_call: hooked at 0000000140AEF66C (target: 00007FF90077EC92)
+hook_call_with_head_and_tail: hooked at 0000000144A9202F (target: 00007FF90077ED3E)
+hook_call_with_head_and_tail: hooked at 00000001414E09BF (target: 00007FF90077ED87)
+hook_jmp: hooked at 00000001414C1F20 (target: 00007FF90077EE0D)
+move_code: moved 7 bytes from 00000001415AEE6C to 00000001415AEE6D
+Patch (size=4) installed at (00000001422FE889)
+hook_jmp: hooked at 00000001415AEE61 (target: 00007FF90077EE85)
+hook_call: hooked at 0000000140C53DEB (target: 00007FF90077EE3F)
+_uniparam_base = 00000001437F4868
+hook_call_rdx: hooked at 0000000141ED972D (target: 00007FF90077EEC4)
+hook_call_rcx: hooked at 0000000141ED8CDC (target: 00007FF90077EF03)
+hook_call: hooked at 0000000141ED9CB0 (target: 00007FF90077EF48)
+hook_call_rdx: hooked at 0000000141EA5317 (target: 00007FF90077EF94)
+hook_call: hooked at 00000001420F1932 (target: 00007FF90077EFD9)
+hook_call: hooked at 00000001420EFD15 (target: 00007FF90077EFF3)
+hook_call_rdx_with_head_and_tail_and_moved_call: hooked at 000000014150F5A0 (target: 00007FF90077EDDB)
+hook_call: hooked at 0000000141F08D83 (target: 00007FF90077F036)
+XInputGetState: 00007FF900853D61
+xinput_get_state_holder: 0000000142530028
+_org_XInputGetState: 0000000000452980
+Memory info: state=0x1000, protect=0x40, type=0x1000000
+now XInputGetState: 00007FF900755EE0
+goal_scored: new calltarget: 0000000140A7CC52 (at: 0000000140478277)
+Memory info: state=0x1000, protect=0x20, type=0x1000000
+hook_call_with_tail: hooked at 0000000140A7CC52 (target: 00007FF90077F215)
+-------------------------------
+sider_free_select: 00007FF90077ECD6
+hook_call_rcx: hooked at 0000000140C67D37 (target: 00007FF90077ECD6)
+Patch (size=7) installed at (0000000141FC36CB)
+hook cache: saving...
+hook cache: written 48 entries
+g_IDirectInput8 = 0000000004437148
+Hooking IDirectInput8::CreateDevice
+old_func is now: 00007FF854E4AFB0
+org IDirectInput8::CreateDevice = 00007FF854E4AFB0
+Memory info: state=0x1000, protect=0x4, type=0x1000000
+now IDirectInput8::CreateDevice = 00007FF900755F70
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Initializing Lua module system:
+jit.version: LuaJIT 2.1.0-beta3
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: lib\CommonLib.lua ...
+Registered for "livecpk_read" event
+OK: Lua module initialized: lib\CommonLib.lua (stack position: 9)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: lib\nesalib.lua ...
+OK: Lua module initialized: lib\nesalib.lua (stack position: 10)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: memwrite-fix.lua ...
+[memwrite-fix.lua] memory.write fix 1.0.2 active (read-write pages are set back after a write)
+[memwrite-fix.lua] memory.read guard active (memory that is gone reads as zeros, no crash)
+OK: Lua module initialized: memwrite-fix.lua (stack position: 11)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: offside.lua ...
+Registered for "after_set_conditions" event
+Registered for "set_teams" event
+[lib\nesalib.lua] loaded setting: banner = 1
+[lib\nesalib.lua] loaded setting: banner_time = 8
+[lib\nesalib.lua] loaded setting: debug_freeze = 0
+[lib\nesalib.lua] loaded setting: end_hold = 1
+[lib\nesalib.lua] loaded setting: fly_from = 0
+[lib\nesalib.lua] loaded setting: fly_time = 4
+[lib\nesalib.lua] loaded setting: fly_to = 165
+[lib\nesalib.lua] loaded setting: free_invert = 1
+[lib\nesalib.lua] loaded setting: free_speed = 10
+[lib\nesalib.lua] loaded setting: leadup = 3
+[lib\nesalib.lua] loaded setting: leadup_frame = 40
+[lib\nesalib.lua] loaded setting: player_angle = 15
+[lib\nesalib.lua] loaded setting: player_distance = 14
+[lib\nesalib.lua] loaded setting: player_frame = 8
+[lib\nesalib.lua] loaded setting: player_height = 5
+[lib\nesalib.lua] loaded setting: player_move = 2
+[lib\nesalib.lua] loaded setting: player_preset = 2
+[lib\nesalib.lua] loaded setting: vertical_back = 10
+[lib\nesalib.lua] loaded setting: vertical_height = 8
+[lib\nesalib.lua] loaded setting: vertical_hold = 1.75
+[lib\nesalib.lua] loaded setting: zone_alpha = 160
+[offside.lua] offside: native D3D11 banner loaded (no ReShade)
+[offside.lua] offside: zone alpha 95 at 0x1420cbaec (v6.5)
+[offside.lua] offside: camera hook at 0x141eaf8ad, output 0x1437f4a40, code cave at 0x2450000
+[offside.lua] offside: CameraOffside vtable 0x142bd3df8, match global 0x1436f3dc8
+[offside.lua] offside: line model hook at 0x1420cb980, code cave at 0x24c0000
+[offside.lua] offside: replay player hook at 0x1421738e0, code cave at 0x33f0000
+Registered for "display_frame" event
+[lib\nesalib.lua] zone_alpha: changed at 0x1420cbaec: 95 --> 160
+Registered for "overlay_on" event
+Registered for "key_down" event
+Registered for "gamepad_input" event
+OK: Lua module initialized: offside.lua (stack position: 12)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: goalreplay.lua ...
+[goalreplay.lua] goalreplay 1.0-rc: match global 0x1436f3dc8, camera output 0x1437f4a40, camera hook already in place (shared), replay player hook already in place (shared), data 0x33f0060
+[goalreplay.lua] goalreplay: player database from the cache (21202 players)
+Registered for "livecpk_read" event
+Registered for "display_frame" event
+Registered for "after_set_conditions" event
+Registered for "set_teams" event
+[lib\nesalib.lua] loaded setting: min_shot_speed = 0
+[lib\nesalib.lua] loaded setting: wipe = 0
+Registered for "overlay_on" event
+Registered for "key_down" event
+Registered for "gamepad_input" event
+OK: Lua module initialized: goalreplay.lua (stack position: 13)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: save_cinematic.lua ...
+[save_cinematic.lua] save_cinematic save-cinematic 1.2.1: match global 0x1436f3dc8, camera cave shared, data 0x2450200, replay hook shared, data 0x33f0060
+[save_cinematic.lua] save_cinematic: player database from the cache (21202 players)
+[save_cinematic.lua] save_cinematic: no local name overrides
+Registered for "livecpk_read" event
+Registered for "set_teams" event
+Registered for "display_frame" event
+OK: Lua module initialized: save_cinematic.lua (stack position: 14)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: SP21StadiumServer.lua ...
+[SP21StadiumServer.lua] config.ini found in G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\content\stadium-server\
+[SP21StadiumServer.lua] Using setting: detailed_logging = 1
+[SP21StadiumServer.lua] Using setting: favorite_stadium = 1
+[SP21StadiumServer.lua] map_teams.txt found in G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\content\stadium-server\map_teams.txt
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 103 -> stadium_id: 004, stadium: Anfield (Anfield)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 196 -> stadium_id: 009, stadium: Anoeta (Anoeta)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 128 -> stadium_id: 009, stadium: BayArena (BayArena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 194 -> stadium_id: 009, stadium: Benito Villamarin (Benito Villamarin)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 191 -> stadium_id: 009, stadium: Estadio da Luz (Estadio da Luz)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 192 -> stadium_id: 009, stadium: Estadio do Dragao (Estadio do Dragao)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 173 -> stadium_id: 009, stadium: Etihad Stadium (Etihad Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 119 -> stadium_id: 001, stadium: Giuseppe Meazza (Giuseppe Meazza)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 177 -> stadium_id: 009, stadium: Goodison Park (Goodison Park)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 204 -> stadium_id: 065, stadium: King Power Stadium (King Power Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 105 -> stadium_id: 009, stadium: London Stadium (London Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 110 -> stadium_id: 009, stadium: Mestalla (Mestalla)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 4125 -> stadium_id: 009, stadium: Olympiastadion Berlin (Olympiastadion Berlin)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 14 -> stadium_id: 009, stadium: Olympiastadion Berlin (Olympiastadion Berlin)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 113 -> stadium_id: 009, stadium: Orange Velodrome (Orange Velodrome)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 135 -> stadium_id: 009, stadium: Otkritie Arena (Otkritie Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 114 -> stadium_id: 012, stadium: Parc des Princes (Parc des Princes)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 181 -> stadium_id: 012, stadium: Parc Olympique Lyonnais (Parc Olympique Lyonnais)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 265 -> stadium_id: 009, stadium: Ramon Sanchez Pizjuan (Ramon Sanchez Pizjuan)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 4137 -> stadium_id: 019, stadium: RheinEnergieStadion (RheinEnergieStadion)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 258 -> stadium_id: 009, stadium: San Mames (San Mames)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 121 -> stadium_id: 030, stadium: San Siro (San Siro)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 109 -> stadium_id: 021, stadium: Santiago Bernabeu (Santiago Bernabeu)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 7 -> stadium_id: 021, stadium: Santiago Bernabeu (Santiago Bernabeu)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 126 -> stadium_id: 051, stadium: Signal Iduna Park (Signal Iduna Park)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 8 -> stadium_id: 009, stadium: Stade de France (Stade de France)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 327 -> stadium_id: 009, stadium: Stadio San Paolo (Stadio San Paolo)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 102 -> stadium_id: 009, stadium: Stamford Bridge (Stamford Bridge)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 130 -> stadium_id: 009, stadium: Telekom Arena (Telekom Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 179 -> stadium_id: 009, stadium: Tottenham Stadium (Tottenham Hotspur Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 197 -> stadium_id: 066, stadium: Ulker Stadium (Ulker Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1217 -> stadium_id: 009, stadium: VEB Arena (VEB Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 273 -> stadium_id: 009, stadium: Vodafone Park (Vodafone Park)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 172 -> stadium_id: 056, stadium: Wanda Metropolitano (Wanda Metropolitano)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1327 -> stadium_id: 009, stadium: Etihad Stadium (东京竞马场)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 389 -> stadium_id: 004, stadium: Anfield (飞翔时针号竞技场)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 4192 -> stadium_id: 030, stadium: San Siro (武道馆)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 176 -> stadium_id: 056, stadium: Wanda Metropolitano (404秘密基地)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 4183 -> stadium_id: 001, stadium: Giuseppe Meazza (格里芬全域作战司令部)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 4194 -> stadium_id: 051, stadium: Signal Iduna Park (中山竞马场)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1589 -> stadium_id: 009, stadium: Workers Stadium (宏山体育场)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 399 -> stadium_id: 007, stadium: Theatre of Dreams Sunset (天宫市体育中心)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 108 -> stadium_id: 002, stadium: Konami\Camp Nou (Camp Nou)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 12 -> stadium_id: 006, stadium: Konami\Stadio Olimpico (Stadio Olimpico)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 122 -> stadium_id: 006, stadium: Konami\Stadio Olimpico (Stadio Olimpico)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 125 -> stadium_id: 006, stadium: Konami\Stadio Olimpico (Stadio Olimpico)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 100 -> stadium_id: 007, stadium: Konami\Old Trafford (Old Trafford)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 193 -> stadium_id: 010, stadium: Konami\Estadio Jose Alvalade (Estadio Jose Alvalade)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 127 -> stadium_id: 011, stadium: Konami\Allianz Arena (Allianz Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1255 -> stadium_id: 014, stadium: Konami\Estadio do Morumbi (Estadio do Morumbi)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1254 -> stadium_id: 016, stadium: Konami\Estadio Urbano Caldeira (Estadio Urbano Caldeira)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 120 -> stadium_id: 022, stadium: Konami\Allianz Stadium (Allianz Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 147 -> stadium_id: 023, stadium: Konami\Saitama Stadium 2002 (Saitama Stadium 2002)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 45 -> stadium_id: 024, stadium: Konami\Estadio do Maracana (Estadio do Maracana)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1248 -> stadium_id: 024, stadium: Konami\Estadio do Maracana (Estadio do Maracana)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1249 -> stadium_id: 024, stadium: Konami\Estadio do Maracana (Estadio do Maracana)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 50 -> stadium_id: 027, stadium: Konami\El Monumental (El Monumental)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 138 -> stadium_id: 027, stadium: Konami\El Monumental (El Monumental)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 139 -> stadium_id: 028, stadium: Konami\Estadio Alberto J. Armando (Estadio Alberto J. Armando)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 137 -> stadium_id: 033, stadium: Konami\Allianz Parque (Allianz Parque)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1245 -> stadium_id: 034, stadium: Konami\Estadio Mineirao (Estadio Mineirao)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1247 -> stadium_id: 035, stadium: Konami\Arena Corinthians (Arena Corinthians)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1252 -> stadium_id: 036, stadium: Konami\Estadio Beira-Rio (Estadio Beira-Rio)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 112 -> stadium_id: 041, stadium: Konami\Stade Louis II (Stade Louis II)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1706 -> stadium_id: 049, stadium: Konami\St. Jakob Park (St. Jakob Park)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 101 -> stadium_id: 052, stadium: Konami\Emirates Stadium (Emirates Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 136 -> stadium_id: 059, stadium: Konami\Estadio Sao Januario (Estadio Sao Januario)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1256 -> stadium_id: 062, stadium: Konami\Estadio Monumental (Estadio Monumental)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 184 -> stadium_id: 063, stadium: Konami\Veltins-Arena (Veltins-Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 131 -> stadium_id: 064, stadium: Konami\Celtic Park (Celtic Park)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 132 -> stadium_id: 065, stadium: Konami\Ibrox Stadium (Ibrox Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 10 -> stadium_id: 070, stadium: Konami\Johan Cruijff Arena (Johan Cruijff Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 116 -> stadium_id: 070, stadium: Konami\Johan Cruijff Arena (Johan Cruijff Arena)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 117 -> stadium_id: 071, stadium: Konami\De Kuip (De Kuip)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 2287 -> stadium_id: 074, stadium: Konami\Estadio Alejandro Villanueva (Estadio Alejandro Villanueva)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 5 -> stadium_id: 005, stadium: Konami\Wembley Stadium connected by EE (Wembley Stadium)
+[SP21StadiumServer.lua]  ==> map_teams.txt stadium assignment::  team_id: 1218 -> stadium_id: 082, stadium: Konami\Gazprom Arena (Gazprom Arena)
+[SP21StadiumServer.lua] map_competitions.txt found in G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\content\stadium-server\map_competitions.txt
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 4 -> stadium_id: , stadium:  () (finals: 056  (Wanda Metropolitano))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 6 -> stadium_id: , stadium:  () (finals: 019  (RheinEnergieStadion))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 6 -> stadium_id: , stadium:  () (finals: 009  (VEB Arena))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 25 -> stadium_id: , stadium:  () (finals: 009  (Benito Villamarin))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 87 -> stadium_id: , stadium:  () (finals: 056  (Wanda Metropolitano))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 84 -> stadium_id: , stadium:  () (finals: 009  (Mestalla))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 26 -> stadium_id: , stadium:  () (finals: 009  (Stade de France))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 88 -> stadium_id: , stadium:  () (finals: 012  (Parc Olympique Lyonnais))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 53 -> stadium_id: , stadium:  () (finals: 009  (Olympiastadion))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 95 -> stadium_id: , stadium:  () (finals: 051  (Signal Iduna Park))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 23 -> stadium_id: , stadium:  () (finals: 005  (Wembley Stadium))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 86 -> stadium_id: , stadium:  () (finals: 005  (Wembley Stadium))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 83 -> stadium_id: , stadium:  () (finals: 005  (Wembley Stadium))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 24 -> stadium_id: , stadium:  () (finals: 007  (Stadio Olimpico))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 89 -> stadium_id: , stadium:  () (finals: 007  (Stadio Olimpico))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 85 -> stadium_id: , stadium:  () (finals: 007  (Stadio Olimpico))
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 002, stadium: Konami\Camp Nou (Camp Nou) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 005, stadium: Konami\\Wembley Stadium connected by EE (Wembley Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 006, stadium: Konami\Stadio Olimpico (Stadio Olimpico) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 007, stadium: Konami\Old Trafford (Old Trafford) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 010, stadium: Konami\Estadio Jose Alvalade (Estadio Jose Alvalade) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 011, stadium: Konami\Allianz Arena (Allianz Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 013, stadium: Konami\Metropole Arena (Metropole Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 014, stadium: Konami\Estadio do Morumbi (Estadio do Morumbi) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 015, stadium: Konami\Estadio de Escorpiao (Estadio de Escorpiao) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 016, stadium: Konami\Estadio Urbano Caldeira (Estadio Urbano Caldeira) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 017, stadium: Konami\Estadio del Nuevo Triunfo (Estadio del Nuevo Triunfo) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 018, stadium: Konami\Stade de Sagittaire (Stade de Sagittaire) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 019, stadium: Konami\Stadio Orione (Stadio Orione) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 020, stadium: Konami\Burg Stadion (Burg Stadion) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 022, stadium: Konami\Allianz Stadium (Allianz Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 023, stadium: Konami\Saitama Stadium 2002 (Saitama Stadium 2002) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 024, stadium: Konami\Estadio do Maracana (Estadio do Maracana) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 027, stadium: Konami\El Monumental (El Monumental) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 028, stadium: Konami\Estadio Alberto J. Armando (Estadio Alberto J. Armando) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 029, stadium: Konami\Konami Stadium (Konami Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 033, stadium: Konami\Allianz Parque (Allianz Parque) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 034, stadium: Konami\Estadio Mineirao (Estadio Mineirao) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 035, stadium: Konami\Arena Corinthians (Arena Corinthians) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 036, stadium: Konami\Estadio Beira-Rio (Estadio Beira-Rio) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 040, stadium: Konami\Estadio del Martingal (Estadio del Martingal) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 041, stadium: Konami\Stade Louis II (Stade Louis II) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 042, stadium: Konami\Rose Park Stadium (Rose Park Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 043, stadium: Konami\Estadio Campeones (Estadio Campeones) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 044, stadium: Konami\Coliseo de los Deportes (Coliseo de los Deportes) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 045, stadium: Konami\Sports Park (Sports Park) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 046, stadium: Konami\Neu Sonne Arena (Neu Sonne Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 047, stadium: Konami\Village Road (Village Road) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 049, stadium: Konami\St. Jakob Park (St. Jakob Park) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 050, stadium: Konami\Hoofdstad Stadion (Hoofdstad Stadion) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 052, stadium: Konami\Emirates Stadium (Emirates Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 054, stadium: Konami\Stadio Nazionale (Stadio Nazionale) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 055, stadium: Konami\Estadio del Tauro (Estadio del Tauro) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 059, stadium: Konami\Estadio Sao Januario (Estadio Sao Januario) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 060, stadium: Konami\Pes League Stadium (Pes League Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 062, stadium: Konami\Estadio Monumental (Estadio Monumental) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 063, stadium: Konami\Veltins-Arena (Veltins-Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 064, stadium: Konami\Celtic Park (Celtic Park) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 065, stadium: Konami\Ibrox Stadium (Ibrox Stadium) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 070, stadium: Konami\Johan Cruijff Arena (Johan Cruijff Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 071, stadium: Konami\De Kuip (De Kuip) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 074, stadium: Konami\Estadio Alejandro Villanueva (Estadio Alejandro Villanueva) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 079, stadium: Konami\Estadio Palestra Italia (Estadio Palestra Italia) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 080, stadium: Konami\eFootball.PRO Arena (eFootball.PRO Arena) (finals:   ())
+[SP21StadiumServer.lua]  ==> map_competitions.txt stadium assignment::  competition: 0 -> stadium_id: 082, stadium: Konami\Gazprom Arena (Gazprom Arena) (finals:   ())
+[SP21StadiumServer.lua] 89 unique stadiums available for random selection in exhibition modes.
+Registered for "set_stadium" event
+Registered for "set_conditions" event
+Registered for "get_stadium_name" event
+Registered for "livecpk_make_key" event
+Registered for "livecpk_get_filepath" event
+Registered for "set_teams" event
+Registered for "overlay_on" event
+Registered for "key_down" event
+Registered for "after_set_conditions" event
+OK: Lua module initialized: SP21StadiumServer.lua (stack position: 15)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: SP21Scoreboard.lua ...
+PROBLEM: Unable to open file: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\modules\SP21Scoreboard.lua
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: SP21Entrance.lua ...
+Registered for "set_teams" event
+Registered for "trophy_rewrite" event
+Registered for "livecpk_make_key" event
+Registered for "livecpk_get_filepath" event
+OK: Lua module initialized: SP21Entrance.lua (stack position: 16)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: SP21Clkits.lua ...
+PROBLEM: Unable to open file: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\modules\SP21Clkits.lua
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: SP21SoundServer.lua ...
+Registered for "set_teams" event
+Registered for "after_set_conditions" event
+Registered for "livecpk_data_ready" event
+OK: Lua module initialized: SP21SoundServer.lua (stack position: 17)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: env.lua ...
+[env.lua] ==> globals:
+[env.lua] input: table: 0x0558b908
+[env.lua] assert: function: builtin#2
+[env.lua] pairs: function: builtin#5
+[env.lua] tostring: function: builtin#18
+[env.lua] table: table: 0x024651e8
+[env.lua] tonumber: function: builtin#17
+[env.lua] io: table: 0x02466118
+[env.lua] audio: table: 0x02475528
+[env.lua] fs: table: 0x0247b970
+[env.lua] error: function: builtin#19
+[env.lua] ffi: table: 0x024741b8
+[env.lua] log: function: 0x0558b8c8
+[env.lua] zlib: table: 0x0558ba08
+[env.lua] jit: table: 0x02469518
+[env.lua] collectgarbage: function: builtin#27
+[env.lua] match: table: 0x02475628
+[env.lua] unpack: function: builtin#15
+[env.lua] math: table: 0x024676a0
+[env.lua] _VERSION: Lua 5.1
+[env.lua] os: table: 0x0558b880
+[env.lua] _G: table: 0x0558b838
+[env.lua] bit: table: 0x02468de0
+[env.lua] string: table: 0x02466dd8
+[env.lua] type: function: builtin#3
+[env.lua] _FILE: env.lua
+[env.lua] memory: table: 0x0246a950
+[env.lua] ipairs: function: builtin#7
+[env.lua] ==> context:
+[env.lua] nesalib: table: 0x02472a70
+[env.lua] kits: table: 0x02469e18
+[env.lua] register: function: 0x02469ce0
+[env.lua] common_lib: table: 0x0246ea90
+[env.lua] sider_dir: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\
+[env.lua] get_event_id: function: 0x02469d48
+[env.lua] custom_evt_rbx: userdata: 0x7ff90077f071
+[env.lua] ==> os:
+[env.lua] date: function: builtin#123
+[env.lua] time: function: builtin#124
+[env.lua] clock: function: builtin#122
+OK: Lua module initialized: env.lua (stack position: 18)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: etrace.lua ...
+Registered for "set_teams" event
+Registered for "set_match_time" event
+Registered for "set_stadium_choice" event
+Registered for "set_stadium" event
+Registered for "set_conditions" event
+Registered for "set_match_settings" event
+Registered for "after_set_conditions" event
+Registered for "get_ball_name" event
+Registered for "get_stadium_name" event
+Registered for "overlay_on" event
+OK: Lua module initialized: etrace.lua (stack position: 19)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: camera.lua ...
+[camera.lua] matched cache hint #0
+[camera.lua] Fanview camera block base address: 0x14260b7d0
+[camera.lua] matched cache hint #1
+[camera.lua] Replays switch address: 0x1420b2ff1
+[camera.lua] matched cache hint #2
+[camera.lua] Dynamic Wide angle read at: 0x1408a1fb9
+[camera.lua] Dynamic Wide org angle address: 0x142598578
+[camera.lua] Dynamic Wide new angle address: 0x1425985a4
+Registered for "set_teams" event
+Registered for "overlay_on" event
+Registered for "key_down" event
+Registered for "gamepad_input" event
+OK: Lua module initialized: camera.lua (stack position: 20)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: Jeremiah Osoba - Realistic TV Broadcast Package.lua ...
+[Jeremiah Osoba - Realistic TV Broadcast Package.lua] [Jeremiah Osoba's Realistic TV Broadcast Package] 1.0.0 by Jeremiah Osoba loaded for FL26; camera cuts ON
+Registered for "display_frame" event
+Registered for "overlay_on" event
+Registered for "key_down" event
+Registered for "context_reset" event
+Registered for "after_set_conditions" event
+OK: Lua module initialized: Jeremiah Osoba - Realistic TV Broadcast Package.lua (stack position: 21)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: jittest.lua ...
+[jittest.lua] jit: table: 0x02469518
+[jittest.lua] status: true SSE2 SSE3 SSE4.1 BMI2 fold cse dce fwd dse narrow loop abc sink fuse
+OK: Lua module initialized: jittest.lua (stack position: 22)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: trophy.lua ...
+PROBLEM: Lua module (trophy.lua) "init" function returned an error: [string "trophy.lua"]:40: bad argument #1 to 'lines' (G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\.\content\trophy-server\map.txt: No such file or directory)
+Module (trophy.lua) is NOT activated
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: matchset.lua ...
+Registered for "set_match_settings" event
+OK: Lua module initialized: matchset.lua (stack position: 23)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: No_Dynamic_Motivation.lua ...
+[No_Dynamic_Motivation.lua] Motivation is : 0.92500001192093
+[No_Dynamic_Motivation.lua] Motivation is : 1.0249999761581
+[No_Dynamic_Motivation.lua] Motivation is : 0.88999998569489
+[No_Dynamic_Motivation.lua] Motivation is : 0.97000002861023
+[No_Dynamic_Motivation.lua] Motivation is : 0.89999997615814
+[No_Dynamic_Motivation.lua] Motivation is : 0.99000000953674
+[No_Dynamic_Motivation.lua] Motivation is : 0.94999998807907
+[No_Dynamic_Motivation.lua] Motivation is : 1.0499999523163
+[No_Dynamic_Motivation.lua] Motivation is : 0.88999998569489
+[No_Dynamic_Motivation.lua] Motivation is : 0.97000002861023
+[No_Dynamic_Motivation.lua] Motivation is : 0.98000001907349
+[No_Dynamic_Motivation.lua] Motivation is : 1.0499999523163
+Registered for "overlay_on" event
+OK: Lua module initialized: No_Dynamic_Motivation.lua (stack position: 24)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: kickoff2.lua ...
+[kickoff2.lua] * Found procedure to be modified at 0x140a65190
+[kickoff2.lua] No map found... 2P kickoff by default for all teams!
+[kickoff2.lua] * Procedure successfully altered: 2 lines inserted for auto-kickoff2 at 0x140a651a0
+OK: Lua module initialized: kickoff2.lua (stack position: 25)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: NeutralPause.lua ...
+[NeutralPause.lua] NeutralPause: bindings.ini 缺失或无法读取；使用默认值
+[NeutralPause.lua] NeutralPause: 暂停：游戏键位 | 比赛计划返回：ESC / B | XInput 控制器：any
+DirectInput 按钮：NONE | 设备：any
+Registered for "set_teams" event
+Registered for "after_set_conditions" event
+Registered for "context_reset" event
+Registered for "display_frame" event
+Registered for "livecpk_data_ready" event
+Registered for "overlay_on" event
+[NeutralPause.lua] NeutralPause: 版本 1.0：停止更新、暂停及只读返回钩子已安装并校验；预览返回功能已就绪
+OK: Lua module initialized: NeutralPause.lua (stack position: 26)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: rng_overhaul.lua ...
+[rng_overhaul.lua] [rng] config: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\\modules\rng_overhaul.ini
+[rng_overhaul.lua] [rng] mode 2
+[rng_overhaul.lua] [rng] mode 2: xorshift32 replacement
+[rng_overhaul.lua] [rng]   fn880 at 0x140a9288c
+[rng_overhaul.lua] [rng]   fn470 at 0x140a92491
+[rng_overhaul.lua] [rng]   fn4E0 at 0x140a924ef
+[rng_overhaul.lua] [rng]   fn530 at 0x140a9253a
+[rng_overhaul.lua] [rng]   fn590_1 at 0x140a9261d
+[rng_overhaul.lua] [rng]   ctor at 0x140a923fd
+[rng_overhaul.lua] [rng]   version 1.01.00
+[rng_overhaul.lua] [rng]   seeder at 0x140a928a0
+[rng_overhaul.lua] [rng]   fn880 entry at 0x140a92880
+[rng_overhaul.lua] [rng]   fn470 entry at 0x140a92470
+[rng_overhaul.lua] [rng]   fn4E0 entry at 0x140a924e0
+[rng_overhaul.lua] [rng]   fn530 entry at 0x140a92530
+[rng_overhaul.lua] [rng]   cave at 0x13fff0000
+[rng_overhaul.lua] [rng]   cave written (1024 bytes)
+[rng_overhaul.lua] [rng]   fn880: 0x140a92880 -> 0x13fff0030
+[rng_overhaul.lua] [rng]   fn470: 0x140a92470 -> 0x13fff0050
+[rng_overhaul.lua] [rng]   fn4E0: 0x140a924e0 -> 0x13fff00c0
+[rng_overhaul.lua] [rng]   fn530: 0x140a92530 -> 0x13fff0110
+[rng_overhaul.lua] [rng]   seeder: 0x140a928a0 -> 0x13fff0170
+[rng_overhaul.lua] [rng]   fn590 inline: 0x140a9261d -> 0x13fff01a0
+[rng_overhaul.lua] [rng]   fn590 state store NOPed at 0x140a9265a
+[rng_overhaul.lua] [rng]   constructor seeds at 0x140a923fd
+[rng_overhaul.lua] [rng] mode 2 done
+OK: Lua module initialized: rng_overhaul.lua (stack position: 27)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: FormationFreedom.lua ...
+Registered for "overlay_on" event
+Registered for "key_down" event
+[FormationFreedom.lua] FormationFreedom: 已开启：中路人数解锁，边路各一人，各条线允许 0–10 人
+OK: Lua module initialized: FormationFreedom.lua (stack position: 28)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: GameSpeed3.lua ...
+[GameSpeed3.lua] [GameSpeed3] init: object_addr=0x1436f0250 nop_addr=0x141b3fbe9 target=+0.0
+Registered for "set_teams" event
+Registered for "after_set_conditions" event
+Registered for "display_frame" event
+Registered for "overlay_on" event
+Registered for "key_down" event
+OK: Lua module initialized: GameSpeed3.lua (stack position: 29)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: PCCEditorPreview.lua ...
+Registered for "set_teams" event
+Registered for "set_home_team_for_kits" event
+Registered for "livecpk_make_key" event
+Registered for "livecpk_get_filepath" event
+[PCCEditorPreview.lua] [PCC Editor] Centered previews enabled; match files preserved
+OK: Lua module initialized: PCCEditorPreview.lua (stack position: 30)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: PCCEFootballDetails.lua ...
+Registered for "livecpk_make_key" event
+Registered for "livecpk_get_filepath" event
+[PCCEFootballDetails.lua] [PCC Details] Ready: 160 actors in 20 detail groups; all selected IDs below 256
+OK: Lua module initialized: PCCEFootballDetails.lua (stack position: 31)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: PESCustomCelebrationsReload.lua ...
+Registered for "overlay_on" event
+[PESCustomCelebrationsReload.lua] [PCC Reload] Active bank=0 count=59
+Registered for "livecpk_make_key" event
+Registered for "livecpk_get_filepath" event
+Registered for "key_up" event
+Registered for "set_teams" event
+Registered for "set_home_team_for_kits" event
+OK: Lua module initialized: PESCustomCelebrationsReload.lua (stack position: 32)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Loading module: PCCEditorDetails.lua ...
+[PCCEditorDetails.lua] [PCC Editor Details] Disabled: Dependency mismatch: modules\PCCEditorPreview.lua
+OK: Lua module initialized: PCCEditorDetails.lua (stack position: 33)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Lua module system initialized.
+Active modules: 25
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Sider initialization complete.
+Initialized in 3.110 seconds
+sound-manager thread started
+Hooking CreateSwapChain
+_org_CreateSwapChain = 00007FF854D9DCC0
+Memory info: state=0x1000, protect=0x2, type=0x1000000
+now CreateSwapChain = 00007FF900754E30
+hr=0x0, IDXGISwapChain: 000000006095C8A0
+==> device: 0000000060BAC970
+==> device: 0000000060BAC970
+==> device context: 000000000A3D5E30
+==> swap chain: 000000006095C8A0
+==> window handle: 0000000002AE192A
+==> width: 1920, height: 1080
+FW1CreateFactory: 000000002942BD10
+FW1FontWrapper: 000000005F211E40
+creating vertex shader from array of 528 bytes
+creating vertex shader from array of 536 bytes
+creating pixel shader from array of 448 bytes
+creating pixel shader from array of 780 bytes
+prep done successfully!
+Hooking Present
+_org_Present = 00007FF854D9F910
+Memory info: state=0x1000, protect=0x40, type=0x1000000
+now Present = 00007FF900755210
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A961C8
+rguid: {6F1D2B60-D5A0-11CF-BFC7-444553540000}
+this is a mouse device (GUID_SysMouse): 0000000051A961C8
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {6F1D2B80-D5A0-11CF-BFC7-444553540000}
+this is a mouse device (GUID_SysMouseEm): 0000000051A95C88
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {6F1D2B81-D5A0-11CF-BFC7-444553540000}
+this is a mouse device (GUID_SysMouseEm2): 0000000051A96008
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A961C8
+rguid: {6F1D2B61-D5A0-11CF-BFC7-444553540000}
+this is a keyboard device (GUID_SysKeyboard): 0000000051A961C8
+Hooking IDirectInputDevice8::GetDeviceState
+old_func is now: 00007FF854E4A830
+org IDirectInputDevice8::GetDeviceState = 00007FF854E4A830
+Memory info: state=0x1000, protect=0x40, type=0x1000000
+now IDirectInputDevice8::GetDeviceState = 00007FF900756380
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {6F1D2B82-D5A0-11CF-BFC7-444553540000}
+this is a keyboard device (GUID_SysKeyboardEm): 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756380.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {6F1D2B83-D5A0-11CF-BFC7-444553540000}
+this is a keyboard device (GUID_SysKeyboardEm2): 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756380.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {C1A783C0-0A26-11EE-8002-444553540000}
+this is some other device: 0000000051A96008
+Hooking IDirectInputDevice8::GetDeviceState
+old_func is now: 00007FF854E4A830
+org IDirectInputDevice8::GetDeviceState = 00007FF900756380
+Memory info: state=0x1000, protect=0x40, type=0x1000000
+now IDirectInputDevice8::GetDeviceState = 00007FF900756450
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {C1A783C0-0A26-11EE-8004-444553540000}
+this is some other device: 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {644E7CB0-53D9-11F1-8001-444553540000}
+this is some other device: 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {9BA9CF70-EFF1-11F1-8002-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F130, 000000000014F390, 0000000000000000) returned: 0000000051A961C8
+rguid: {9BA9CF70-EFF1-11F1-8002-444553540000}
+this is some other device: 0000000051A961C8
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {644F4000-53D9-11F1-8002-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A96008
+rguid: {644F4000-53D9-11F1-8003-444553540000}
+this is some other device: 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {9BAA1D90-EFF1-11F1-8003-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F130, 000000000014F390, 0000000000000000) returned: 0000000051A96008
+rguid: {9BAA1D90-EFF1-11F1-8003-444553540000}
+this is some other device: 0000000051A96008
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {5479B3A0-7278-11F1-8005-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {644F4000-53D9-11F1-8004-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {5479DAB0-7278-11F1-8007-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {644F8E20-53D9-11F1-8005-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {547A01C0-7278-11F1-8009-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {547A01C0-7278-11F1-800B-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {C1A783C0-0A26-11EE-8005-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {C1A97F90-0A26-11EE-8008-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F440, 0000000053645308, 0000000000000000) returned: 0000000051A95C88
+rguid: {C1A97F90-0A26-11EE-8009-444553540000}
+this is some other device: 0000000051A95C88
+IDirectInputDevice8::GetDeviceState already hooked to 00007FF900756450.
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F620, 000000000014F880, 0000000000000000) returned: 0000000051A95C88
+rguid: {6F1D2B61-D5A0-11CF-BFC7-444553540000}
+this is a keyboard device (GUID_SysKeyboard): 0000000051A95C88
+Hooking IDirectInputDevice8::GetDeviceState
+old_func is now: 00007FF854E4A830
+org IDirectInputDevice8::GetDeviceState = 00007FF900756450
+Memory info: state=0x1000, protect=0x40, type=0x1000000
+now IDirectInputDevice8::GetDeviceState = 00007FF900756380
+****
+sider_CreateDevice(self:000000004FA1C3A8): called
+IDirectInput8::CreateDevice(000000004FA1C3A8, 000000000014F620, 000000000014F880, 0000000000000000) returned: 0000000053EA6D78
+rguid: {6F1D2B60-D5A0-11CF-BFC7-444553540000}
+this is a mouse device (GUID_SysMouse): 0000000053EA6D78
+kb_handle = 00000000335D0B51
+[offside.lua] offside: free camera: gamepad through xinput1_4.dll
+[offside.lua] offside: native banner failed; check offside_renderer.log
+[goalreplay.lua] goalreplay: overlay add-on found (128 values)
+[save_cinematic.lua] save_cinematic: overlay add-on found (128 values)
+[GameSpeed3.lua] [GameSpeed3] applied speed=+0.0 (tick=18518.52 us, readback=18518.52 us @ 0x2a4e4c38)
+[lib\CommonLib.lua] Unzlibbed data retrieved for file common\etc\pesdb\CompetitionEntry.bin:: len: 15180
+[lib\CommonLib.lua] Unzlibbed data retrieved for file common\etc\pesdb\CompetitionRegulation.bin:: len: 7240
+[goalreplay.lua] goalreplay: player database: PlayerAssignment.bin taken from the game
+[goalreplay.lua] goalreplay: player database cached (41446 lines)
+[save_cinematic.lua] save_cinematic: player database: PlayerAssignment.bin taken from the game
+[goalreplay.lua] goalreplay: player database: Player.bin taken from the game
+[goalreplay.lua] goalreplay: player database cached (41446 lines)
+[save_cinematic.lua] save_cinematic: player database: Player.bin taken from the game
+uniparam loaded at: 00007FF4F95F0010
+uniparam size: 458720 (0x6ffe0)
+uniparam:: step 1: reading existing structure...
+numItems = 00000a83
+processed 2691 kits
+processed 750 teams
+uniparam:: step 2: starting the dummification ...
+uniparam:: added 72 dummy kit blocks
+uniparam:: step 3: rebuild the structure
+memory needed: 453424 bytes
+total kits in new structure: 2763
+uniparam:: new structure created at: 00000000F89C55B0
+new uniparam at: 00000000F89C55B0
+new uniparam size: 453424 (0x6eb30)
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_00_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_01_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_02_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_03_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_04_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_05_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_06_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_07_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_08_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_09_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_10_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_11_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_12_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_13_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_14_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_15_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_16_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_17_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_18_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\face\animations\add\pcc_ef5_atlas_19_face.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_00_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_00_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_01_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_01_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_02_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_02_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_03_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_03_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_04_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_04_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_05_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_05_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_06_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_06_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_07_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_07_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_08_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_08_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_09_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_09_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_10_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_10_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_11_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_11_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_12_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_12_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_13_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_13_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_14_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_14_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_15_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_15_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_16_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_16_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_17_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_17_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_18_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_18_handr.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_19_handl.gani
+[PCCEFootballDetails.lua] [PCC EF5] Asset requested: common\anime\foxanim\hand\animations\pcc_ef5_atlas_19_handr.gani
+[goalreplay.lua] goalreplay: player database: Player.bin taken from the game
+[goalreplay.lua] goalreplay: player database cached (41446 lines)
+[save_cinematic.lua] save_cinematic: player database: Player.bin taken from the game
+[goalreplay.lua] goalreplay: player database: PlayerAssignment.bin taken from the game
+[goalreplay.lua] goalreplay: player database cached (41446 lines)
+[save_cinematic.lua] save_cinematic: player database: PlayerAssignment.bin taken from the game
+[lib\CommonLib.lua] Unzlibbed data retrieved for file common\etc\pesdb\CompetitionRegulation.bin:: len: 7240
+[lib\CommonLib.lua] Unzlibbed data retrieved for file common\etc\pesdb\CompetitionEntry.bin:: len: 15180
+sider_edit_team_id: team = 4183
+sider_clear_team_for_kits: home=131071, is_edit_mode=0
+sider_clear_team_for_kits: away=131071, is_edit_mode=0
+sider_kit_status: ksi=00000001436F5180, tu_impl=00000000CC7BE1B0
+sider_kit_status: ksi->home=131071, ksi->away=131071
+sider_kit_status: tu_impl->home=16268, tu_impl->away=0
+sider_kit_status: is_edit_mode=1
+sider_set_team_for_kits: ksi=00000001436F5180, which=00000001436F5190
+sider_set_team_for_kits: home=4183, is_edit_mode=1
+context reset
+[memwrite-fix.lua] memory.read guard: 3127 reads/s over the last 60 s, 0 bad reads stopped so far
+sider_edit_team_id: team = 387
+sider_set_team_for_kits: ksi=00000001436F5180, which=00000001436F5190
+sider_set_team_for_kits: home=387, is_edit_mode=1
+context reset
+sider_edit_team_id: team = 4183
+sider_set_team_for_kits: ksi=00000001436F5180, which=00000001436F5190
+sider_set_team_for_kits: home=4183, is_edit_mode=1
+context reset
+[memwrite-fix.lua] memory.read guard: 3832 reads/s over the last 601 s, 0 bad reads stopped so far
+added sound object 00000000CE6BE5D0
+playing: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\toggle.wav
+all samples played for sound object 00000000CE6BE5D0
+sound object 00000000CE6BE5D0 is done
+added sound object 00000000CE6BE9D0
+playing: G:\Games\PES2021_Re\eFootball PES 2021\Sider SP21\toggle.wav
+all samples played for sound object 00000000CE6BE9D0
+sound object 00000000CE6BE9D0 is done
+sider_edit_team_id: team = 131071
+sider_clear_team_for_kits: home=131071, is_edit_mode=0
+sider_clear_team_for_kits: away=131071, is_edit_mode=0

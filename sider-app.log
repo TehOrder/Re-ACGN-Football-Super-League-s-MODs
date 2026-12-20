@@ -1,0 +1,8 @@
+============================
+Sider App: version 7.4.1 (0)
+handle = 0000000031120DE1
+Main: Init DONE
+WindowProc:: uMsg=0x2
+windows hooks: handle = 0000000031120DE1
+windows hooks: CBT unhooked
+WindowProc:: sider exiting
