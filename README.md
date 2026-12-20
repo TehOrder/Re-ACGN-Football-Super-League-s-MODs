@@ -1,2 +1,3 @@
 # Re-ACGN-Football-Super-League-s-MODs
 展示Re二次元超级联赛当前使用的比赛插件以及文件结构，本仓库持续更新中
+上传内容只包括Data内的dt18，以及Sider文件夹内的Sider本体内容和livepack文件夹（暂时不包括单独挂载的队伍模型，目前Lovelive队是使用Sider挂载的）、modules文件夹
